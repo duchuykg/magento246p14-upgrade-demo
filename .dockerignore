@@ -1,0 +1,9 @@
+.git
+.idea
+.vscode
+generated
+node_modules
+pub/media
+pub/static
+var
+vendor
